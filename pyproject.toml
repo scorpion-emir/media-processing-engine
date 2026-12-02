@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "media-processing-engine"
+version = "0.1.0"
+description = "A small, reusable Python library and command-line tool for processing images."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+    { name = "Amirreza Rahbar", email = "amirreza.r1999@yahoo.com" }
+]
+dependencies = [
+    "pillow",
+    "typer",
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[project.scripts]
+mediakit = "mediakit.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mediakit"]

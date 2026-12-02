@@ -1,0 +1,5 @@
+**start using .venv**
+
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+python -m venv .venv
